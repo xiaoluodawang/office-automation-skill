@@ -66,7 +66,7 @@ python scripts/check_delivery.py 报表.xlsx 汇报.pptx 报告.docx
 - **统一契约**：派活用固定 JSON（skill_name / task / inputs / constraints / expected_output），子 Skill 回 `status / summary / artifacts / sources / risks / next_actions`，多任务串起来不会丢信息。
 - **安全默认值**：数据库默认只读；写操作先给影响范围再等确认；不带 WHERE 的 `DELETE`/`UPDATE` 和 `DROP`/`TRUNCATE` 由脚本直接拦。
 - **不编数据**：缺的写 `{{待补充}}`，查不到的写「未能核实」，`check_delivery.py` 会把残留占位符挑出来。
-- **能力不足就降级说清**：没有 openpyxl 就交付 CSV + 公式清单，没有 python-pptx 就交付大纲 + 文案，绝不假装生成了文件。
+- **能力不足就降级说清**：没有 openpyxl 就交付 CSV + 公式清单，没有 python-pptx 就交付大纲 + 文案，不会假装已经生成了文件。
 
 ## 环境要求
 
